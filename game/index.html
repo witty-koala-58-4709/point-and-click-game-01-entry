@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lantern Keeper's Attic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #17101c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { position: relative; width: min(1280px, 100vw); aspect-ratio: 16 / 9; }
+  canvas { display: block; width: 100%; height: 100%; cursor: default; }
+  #hint {
+    position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%);
+    color: #d8c9a3; font: 12px Georgia, serif; opacity: 0.7; pointer-events: none;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">click the glowing things &middot; Marlow likes company</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
